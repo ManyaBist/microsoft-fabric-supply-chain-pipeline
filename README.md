@@ -15,3 +15,7 @@ DataCo Smart Supply Chain — 180,519 records, 53 columns
 - Gold: 5 business-ready aggregation tables
 
 <img width="956" height="493" alt="Screenshot 2026-06-08 124024" src="https://github.com/user-attachments/assets/141302cb-2cb6-4550-8384-37af24226151" />
+<img width="959" height="491" alt="Screenshot 2026-06-08 125905" src="https://github.com/user-attachments/assets/19dd7ee3-b534-46ef-8a25-78d1970ead7a" />
+<img width="959" height="491" alt="Screenshot 2026-06-08 125956" src="https://github.com/user-attachments/assets/15523b4b-ece9-44af-9ed5-c46eddf63d2d" />
+
+
